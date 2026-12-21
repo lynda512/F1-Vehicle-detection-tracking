@@ -1,0 +1,8 @@
+split,class,boxes,precision,recall,mAP50,mAP50-95,found_at_0.25,wrong_class_at_0.25,missed_at_0.25
+val,Car,116,0.942,0.842,0.884,0.716,101,0,15
+val,Safety car,1,1.000,0.000,1.000,0.600,0,0,1
+val,average,117,0.971,0.421,0.942,0.658,101,0,16
+test,Car,73,0.767,0.822,0.879,0.667,60,0,13
+test,Other Car,1,0.909,1.000,1.000,0.600,0,1,0
+test,Safety car,2,1.000,0.000,0.000,0.000,0,2,0
+test,average,76,0.892,0.607,0.626,0.422,60,3,13
