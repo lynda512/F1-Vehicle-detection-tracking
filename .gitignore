@@ -1,0 +1,16 @@
+# Datasets (download with the notebook)
+f1-detection-*/
+
+# Raw training runs and model weights
+runs/
+*.pt
+*.cache
+
+# Secrets
+.env
+
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+venv/
