@@ -1,0 +1,31 @@
+# 19/50 iterations complete ✅ (7063.11s)
+# Results saved to /kaggle/working/runs/detect/tune
+# Best fitness=0.65653 observed at iteration 5
+# Best fitness metrics are {'metrics/precision(B)': 0.97407, 'metrics/recall(B)': 0.42241, 'metrics/mAP50(B)': 0.94057, 'metrics/mAP50-95(B)': 0.65653, 'val/box_loss': 0.76142, 'val/cls_loss': 0.4755, 'val/dfl_loss': 1.02163, 'fitness': 0.65653}
+# Best fitness model is /kaggle/working/runs/detect/tune/weights
+lr0: 0.00418
+lrf: 0.01338
+momentum: 0.94258
+weight_decay: 0.0
+warmup_epochs: 2.58142
+warmup_momentum: 0.79751
+box: 7.5133
+cls: 0.35572
+cls_pw: 0.00253
+dfl: 1.40865
+hsv_h: 0.01275
+hsv_s: 0.63058
+hsv_v: 0.31099
+degrees: 0.0
+translate: 0.11045
+scale: 0.50445
+shear: 0.0
+perspective: 0.0
+flipud: 0.0
+fliplr: 0.50282
+bgr: 0.00498
+mosaic: 0.99611
+mixup: 0.00098
+cutmix: 0.01226
+copy_paste: 0.00843
+close_mosaic: 7
